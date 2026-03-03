@@ -1,0 +1,252 @@
+/*Обнуление*/
+*{padding: 0;margin: 0;border: 0;}
+*,*:before,*:after{-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing: border-box;}
+:focus,:active{outline: none;}
+a:focus,a:active{outline: none;}
+nav,footer,header,aside{display: block;}
+html,body{height:100%;width:100%;font-size:100%;line-height:1;font-size:14px;-ms-text-size-adjust:100%;-moz-text-size-adjust:100%;-webkit-text-size-adjust:100%;}
+input,button,textarea{font-family:inherit;}
+input::-ms-clear{display: none;}
+button{cursor: pointer;}
+button::-moz-focus-inner{padding:0;border:0;}
+a,a:visited{text-decoration: none;}
+a:hover{text-decoration: none;}
+ul li{list-style: none;}
+img{vertical-align: top;}
+h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: inherit;}
+/*--------------------*/
+
+html, body{
+	height: 100%;
+}
+body{
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper {
+	display: flex;
+	min-height: 100%;
+	overflow: hidden;
+	flex-direction: column;
+}
+
+.container{
+	padding: 0px 15px;
+	margin: 0 auto;
+	max-width: 1200px;
+}
+@media (max-width: 1200px){
+	.container{
+		max-width: 970px;
+	}
+}
+@media (max-width: 992px){
+	.container{
+		max-width: 750px;
+	}
+}
+@media (max-width: 767px){
+	.container{
+		max-width: none;
+	}
+}
+
+.navigation__logo{
+	margin-top: 26px;
+	font-size: 30px;
+	color: black;
+}
+.navigation__row{
+	height: 148px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+.navigation__menu{
+	min-width: 400px;
+	height: 60px;
+	align-content: center;
+	margin-top: 16px;
+}
+.navigation__list{
+	display: flex;
+	gap: 27px
+}
+.navigation__link{
+	color: black;
+	font-size: 14px;
+}
+.navigation__info{
+	width: 127px;
+	height: 48px;
+	font-size: 14px;
+	color: white;
+	background-color: #485C11;
+	border-radius: 24px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+}
+/* .navigation__info::after{
+	content: "";
+	background-image: ;
+} */
+
+h1{
+	font-size: 140px;
+	font-family: 'Times New Roman', Times, serif;
+	text-align: center;
+	padding-bottom: 100px;
+}
+.header__content{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.content1{
+	position: relative;
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+	z-index: 2;
+}
+.content1 img{
+	border: 10px solid;
+	border-radius: 30px;
+	border-bottom: none;
+	border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+}
+.content2{
+	position: relative;
+	width: 100%;
+	height: 360px;
+	background-color: #485C11;
+	border-radius: 40px;
+	transform: translateY(-100%);
+	z-index: 1;
+	margin-bottom: -360px;
+}
+
+.logo-cloud{
+	margin-bottom: 80px;
+}
+.logo-cloud__p{
+	margin-top: 50px;
+	color: darkgray;
+	font-size: 15px;
+}
+.main__logos{
+	margin-top: 50px;
+	display: flex;
+	justify-content: center;
+	gap: 60px;
+}
+
+.headline-and-icons__text{
+	min-height: 192px;
+	margin-bottom: 50px;
+}
+.main__p{
+	color: darkgray;
+	font-size: 12px;
+}
+h2{
+	margin: 50px 0px;
+	font-size: 60px;
+	font-family: 'Times New Roman', Times, serif;
+}
+.benefits-section__p{
+	color: darkgray;
+	font-size: 15px;
+}
+.headline-and-icons__icons{
+	min-height: 290px;
+	display: flex;
+	flex-direction: row;
+	padding-top: 45px;
+	gap: 20px;
+}
+.item__heading{
+	color: black;
+	font-size: 18px;
+	margin: 24px 0 20px 0;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+.features-carousel{
+	display: flex;
+	flex-direction: row;
+	margin-top: 120px;
+	gap: 20px;
+}
+
+.features-carousel__list{
+	list-style-type: none;
+	counter-reset: my-counter;
+	padding-left: 0;
+	margin-top: 60px;
+}
+.features-carousel__list li{
+	counter-increment: my-counter;
+	margin-bottom: 40px;
+}
+.features-carousel__list li::before{
+	content: counter(my-counter, decimal-leading-zero) " ";
+	color: darkgray;
+	font-size: 15px;
+}
+.features-carousel__item{
+	color: black;
+	font-size: 15px;
+}
+.features-carousel__info{
+	width: 138px;
+	height: 48px;
+	font-size: 14px;
+	color: black;
+	background-color: #DFECC6;
+	border-radius: 24px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+}
+
+.specifications-table__text{
+	text-align: center;
+	margin: 80px 0;
+}
+.specifications-table__btn{
+	display: flex;
+	justify-content: center;
+	margin-top: 40px;
+}
+.specifications-table__table{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+}
+
+h3{
+	font-size: 25px;
+	text-align: center;
+	margin: 40px 0 25px 0;
+}
+h3.shadow {
+	text-shadow: 1px 1px;
+}
+h3.normal{
+	color: darkgray;
+}
+
+.specifications-table__item{
+	font-size: 12px;
+	margin: 32px 0 0 52px;
+}
+.specifications-table__list li::before{
+	content: "";
+	background: url("../img/Checkicon.png");
+	margin: 0px 10px 0px 0px;
+}
